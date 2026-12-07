@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Wear BD | অনলাইন পোশাকের দোকান</title>
+  <meta name="description" content="বাংলাদেশে জ্যাকেট, টি-শার্ট ও ক্যাজুয়াল পোশাক অনলাইনে অর্ডার করুন।">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">বাংলাদেশজুড়ে ডেলিভারি • ক্যাশ অন ডেলিভারি</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">U</span><span>Urban Wear <small>BD</small></span></a>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="জ্যাকেট, টি-শার্ট খুঁজুন..."></label>
+    <button class="cart-button" id="openCart">🛒 কার্ট <b id="cartCount">0</b></button>
+  </header>
+  <nav class="nav">
+    <a href="#home">হোম</a><a href="#products">সব পণ্য</a><a href="#products" data-category="Jacket">জ্যাকেট</a><a href="#products" data-category="T-Shirt">টি-শার্ট</a><a href="#contact">যোগাযোগ</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">নতুন কালেকশন ২০২৬</p>
+        <h1>স্টাইল হোক<br><em>আপনার মতো</em></h1>
+        <p>দৈনন্দিন ফ্যাশন, ভালো মান এবং সাশ্রয়ী দাম।</p>
+        <a class="primary-button" href="#products">শপিং শুরু করুন →</a>
+      </div>
+      <div class="hero-art" aria-label="শীতের পোশাকের ইলাস্ট্রেশন">
+        <div class="sun"></div><div class="jacket-shape"><span></span></div>
+        <div class="sale-tag">নতুন<br><strong>কালেকশন</strong></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>🚚</span><strong>সারা দেশে ডেলিভারি</strong><small>কুরিয়ারে পণ্য পাঠানো হবে</small></div>
+      <div><span>💵</span><strong>ক্যাশ অন ডেলিভারি</strong><small>পণ্য হাতে পেয়ে মূল্য দিন</small></div>
+      <div><span>✔️</span><strong>সহজ অর্ডার</strong><small>WhatsApp-এ অর্ডার নিশ্চিত</small></div>
+    </section>
+
+    <section class="section-head" id="products">
+      <div><p class="eyebrow">আপনার পছন্দের কালেকশন</p><h2>জনপ্রিয় পণ্য</h2></div>
+      <div class="filters">
+        <button class="filter active" data-filter="All">সব</button>
+        <button class="filter" data-filter="Jacket">জ্যাকেট</button>
+        <button class="filter" data-filter="T-Shirt">টি-শার্ট</button>
+        <button class="filter" data-filter="Hoodie">হুডি</button>
+      </div>
+    </section>
+    <section class="product-grid" id="productGrid"></section>
+
+    <section class="contact-panel" id="contact">
+      <div><p class="eyebrow">আমাদের সঙ্গে যোগাযোগ</p><h2>অর্ডার বা পণ্য সম্পর্কে জানতে চান?</h2><p>নিচের বোতামে চাপ দিয়ে WhatsApp-এ যোগাযোগ করুন।</p></div>
+      <a class="primary-button" id="contactWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">U</span><span>Urban Wear <small>BD</small></span></a><p>© <span id="year"></span> Urban Wear BD. সর্বস্বত্ব সংরক্ষিত।</p><small>ডেমো ওয়েবসাইট—প্রকাশের আগে নিজের তথ্য ও পণ্যের ছবি বসান।</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="আপনার কার্ট">
+    <div class="drawer-head"><h2>আপনার কার্ট</h2><button id="closeCart" aria-label="কার্ট বন্ধ করুন">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total"><span>মোট</span><strong id="cartTotal">৳০</strong></div>
+    <form id="checkoutForm" class="checkout-form">
+      <h3>ডেলিভারির তথ্য</h3>
+      <input name="customerName" placeholder="আপনার নাম" required>
+      <input name="phone" type="tel" placeholder="মোবাইল নম্বর" required>
+      <textarea name="address" placeholder="সম্পূর্ণ ঠিকানা (জেলা/উপজেলা সহ)" required rows="3"></textarea>
+      <button class="primary-button full" type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+      <small>অর্ডার পাঠানোর আগে পণ্যের পরিমাণ ও ঠিকানা যাচাই করুন।</small>
+    </form>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
